@@ -1,0 +1,822 @@
+# PROJECT: OMNIVERSE — The Reality Engine
+
+## 1. Core mission
+
+Build an extraordinary, scientifically grounded, fully interactive, real-time 3D universe simulator that runs entirely inside a web browser and can be hosted freely on GitHub Pages.
+
+Create a digital representation of our observable universe, spanning cosmic history, astronomical structures, planetary environments, human civilization, cities, and microscopic reality.
+
+The experience must feel like navigating reality itself rather than browsing a traditional website.
+
+**Tagline: From the beginning of everything to exactly where you stand.**
+
+Combine the scientific depth of NASA, the exploration capabilities of SpaceEngine, the geographical detail of Google Earth, the cinematic atmosphere of Interstellar, and the interface precision of a premium futuristic operating system.
+
+Do not create a generic landing page, a basic solar system demonstration, or a collection of disconnected animations.
+
+Build a functional exploration engine.
+
+## 2. Technology architecture
+
+Use:
+
+- Three.js for real-time 3D rendering.
+- WebGPU where supported, with WebGL 2 fallback.
+- TypeScript.
+- React and Vite.
+- React Three Fiber where appropriate.
+- GLSL and WGSL custom shaders.
+- Web Workers for heavy calculations.
+- IndexedDB for local data caching.
+- GPU instancing for massive astronomical object populations.
+- Procedural generation with deterministic seeds.
+- Progressive asset streaming.
+- GitHub Actions for automated deployment.
+- GitHub Pages for static hosting.
+
+The application must not require a paid backend, proprietary API keys, mandatory accounts, or a subscription.
+
+Use modular architecture so that individual simulation systems can be expanded independently.
+
+## 3. Seamless scale navigation
+
+Implement a continuous logarithmic zoom system spanning approximately 10⁻³⁵ to 10²⁷ meters.
+
+Allow users to navigate between:
+
+- Observable universe.
+- Cosmic web.
+- Galactic superclusters.
+- Galaxy clusters.
+- Individual galaxies.
+- Nebulae.
+- Star clusters.
+- Stellar systems.
+- Black holes.
+- Solar system.
+- Planets.
+- Moons.
+- Asteroids.
+- Planetary atmospheres.
+- Continents.
+- Countries.
+- States.
+- Cities.
+- Neighborhoods.
+- Streets.
+- Human-scale objects.
+- Biological cells.
+- DNA.
+- Molecules.
+- Atoms.
+- Subatomic particles.
+- Theoretical Planck-scale visualization.
+
+Use floating-origin coordinates, hierarchical reference frames, logarithmic depth buffers, camera-relative rendering, and intelligent level-of-detail transitions to avoid precision errors.
+
+Never attempt to render the entire universe simultaneously.
+
+Generate or load only the regions relevant to the observer.
+
+Clearly distinguish observed, reconstructed, procedurally generated, and theoretical environments.
+
+## 4. Big Bang and cosmic evolution
+
+Create an interactive cinematic timeline beginning with the earliest scientifically modeled stages of the universe.
+
+Include:
+
+- Theoretical Planck epoch.
+- Cosmic inflation.
+- Quark-gluon plasma.
+- Formation of elementary particles.
+- Primordial nucleosynthesis.
+- Recombination.
+- Cosmic microwave background.
+- Cosmic dark ages.
+- Formation of the first stars.
+- Formation of galaxies.
+- Supernova explosions.
+- Formation of heavy elements.
+- Growth of the cosmic web.
+- Formation of the Milky Way.
+- Birth of the Sun.
+- Formation of Earth.
+- Evolution of planetary environments.
+- Emergence of life.
+- Human civilization.
+- Present-day universe.
+- Possible future cosmic evolution.
+
+Represent the Big Bang as the expansion of space, not an explosion originating from a central point in empty space.
+
+Provide cinematic transitions between epochs, explanatory overlays, scientific uncertainty indicators, and interactive timeline scrubbing.
+
+## 5. Observable universe
+
+Create a breathtaking large-scale visualization of the cosmic web.
+
+Render:
+
+- Galactic filaments.
+- Cosmic voids.
+- Superclusters.
+- Dark matter distribution models.
+- Galaxy clusters.
+- Observable-universe boundaries relative to the observer.
+- Cosmic microwave background.
+- Large-scale gravitational structures.
+
+Use volumetric shaders, particle systems, density fields, and scientific datasets where available.
+
+Include scientifically contextualized visualizations of:
+
+- Laniakea Supercluster.
+- Virgo Cluster.
+- Local Group.
+- Great Attractor.
+- Boötes Void.
+- Sloan Great Wall.
+
+Do not present unknown regions as precisely mapped environments.
+
+## 6. Galaxy engine
+
+Generate visually realistic galaxies using physically inspired procedural algorithms.
+
+Support:
+
+- Spiral galaxies.
+- Barred spiral galaxies.
+- Elliptical galaxies.
+- Lenticular galaxies.
+- Irregular galaxies.
+- Dwarf galaxies.
+- Active galactic nuclei.
+- Interacting galaxies.
+
+Create dynamic galactic rotation, dust lanes, stellar populations, glowing nebulae, central bulges, and star-forming regions.
+
+Include recognizable astronomical objects such as:
+
+- Milky Way.
+- Andromeda.
+- Triangulum Galaxy.
+- Whirlpool Galaxy.
+- Sombrero Galaxy.
+- Large and Small Magellanic Clouds.
+- M87.
+
+Use catalog positions and known physical properties whenever reliable data exists.
+
+## 7. Stellar simulation engine
+
+Simulate stars using scientifically meaningful properties.
+
+Include:
+
+- Main-sequence stars.
+- Red dwarfs.
+- Red giants.
+- Blue giants.
+- Supergiants.
+- White dwarfs.
+- Neutron stars.
+- Pulsars.
+- Magnetars.
+- Binary and multiple-star systems.
+- Protostars.
+- Stellar remnants.
+
+Implement animated stellar surfaces, plasma motion, granulation, solar flares, prominences, coronal mass ejections, stellar winds, and magnetic-field visualizations.
+
+Derive stellar color from effective temperature.
+
+Provide an interactive Hertzsprung–Russell diagram.
+
+Allow users to explore stellar evolution from formation to final remnant.
+
+## 8. Black hole engine
+
+Create physically inspired black hole rendering with:
+
+- Gravitational lensing.
+- Photon rings.
+- Black hole shadows.
+- Accretion disks.
+- Relativistic Doppler beaming.
+- Gravitational redshift visualization.
+- Frame-dragging illustrations.
+- Relativistic jets.
+- Tidal disruption events.
+- Black hole mergers.
+- Gravitational-wave visualizations.
+
+Include Sagittarius A*, M87*, and other cataloged black holes.
+
+Provide an optional educational mode explaining what the observer experiences near a black hole.
+
+Clearly identify approximations and speculative visualizations.
+
+## 9. Solar system
+
+Reconstruct our solar system with accurate relative dimensions and orbital behavior.
+
+Include:
+
+- Sun.
+- All eight planets.
+- Major moons.
+- Dwarf planets.
+- Asteroid belt.
+- Kuiper belt.
+- Scattered disk.
+- Theoretical Oort cloud distribution.
+- Comets.
+- Near-Earth objects.
+- Selected spacecraft.
+
+Implement:
+
+- Axial tilt.
+- Planetary rotation.
+- Orbital inclination.
+- Elliptical trajectories.
+- Eclipses.
+- Transits.
+- Planetary conjunctions.
+- Ring systems.
+- Atmospheric scattering.
+- Realistic shadows.
+- Day and night cycles.
+- Seasonal changes.
+- Retrograde motion.
+
+Use astronomical ephemerides or validated orbital models rather than arbitrary circular animations.
+
+Provide both true-scale and enhanced-visibility modes.
+
+## 10. Planetary surface engine
+
+Allow users to descend from orbit toward planetary surfaces.
+
+Create distinct planetary environments with:
+
+- Mountains.
+- Craters.
+- Canyons.
+- Volcanoes.
+- Ice caps.
+- Deserts.
+- Oceans where applicable.
+- Atmospheric haze.
+- Cloud systems.
+- Surface elevation.
+- Physically inspired terrain materials.
+
+Use real planetary imagery and elevation datasets wherever available.
+
+Support procedural terrain for unmapped regions, explicitly labeled as generated.
+
+Include surface exploration, orbital exploration, and cinematic flyovers.
+
+## 11. Earth — Digital twin
+
+Build Earth as the most detailed planetary environment in the application.
+
+Implement:
+
+- Real geographical coordinates.
+- Satellite imagery.
+- Terrain elevation.
+- Continents and oceans.
+- Political boundaries.
+- Countries, states, and cities.
+- Roads and landmarks.
+- Available 3D building footprints.
+- Atmospheric scattering.
+- Realistic ocean reflections.
+- Animated clouds.
+- City lights at night.
+- Aurora effects.
+- Polar ice.
+- Seasonal vegetation visualization.
+- Sun position based on date and time.
+- Moon phases.
+- Solar and lunar eclipses.
+
+Where accessible, provide optional data layers for:
+
+- Population density.
+- Temperature.
+- Precipitation.
+- Air quality.
+- Earthquakes.
+- Wildfires.
+- Tropical cyclones.
+- Ocean currents.
+- Tectonic plates.
+- Satellite trajectories.
+- International Space Station.
+
+Clearly label live, historical, estimated, cached, and simulated data.
+
+## 12. From the universe to your city
+
+Create a signature feature called **Find My Place in the Universe**.
+
+After receiving explicit browser location permission:
+
+1. Determine the user's approximate or permitted precise coordinates.
+2. Begin at the observable-universe scale.
+3. Travel through the cosmic web.
+4. Enter the Local Group.
+5. Approach the Milky Way.
+6. Locate the solar system.
+7. Approach Earth.
+8. Enter the atmosphere.
+9. Locate the user's country.
+10. Descend toward their state and city.
+11. Approach the available neighborhood-level map.
+12. Display their position on Earth.
+
+Create a cinematic, uninterrupted camera sequence with intelligent speed transitions.
+
+If location permission is denied, allow manual city search.
+
+Never transmit or store precise user coordinates unnecessarily.
+
+Display a personalized cosmic address:
+
+Observable Universe → Laniakea Region → Local Group → Milky Way → Orion Spur → Solar System → Earth → Continent → Country → State → City.
+
+## 13. Time machine
+
+Build a universal time-control system.
+
+Features:
+
+- Pause.
+- Resume.
+- Reverse supported deterministic simulations.
+- Fast-forward.
+- Slow motion.
+- Date and time selection.
+- Jump to astronomical events.
+- Historical epochs.
+- Future orbital predictions.
+- Timeline bookmarks.
+
+Support time scales ranging from fractions of a second to billions of years.
+
+Use analytical evaluation or precomputed states for extreme time jumps instead of blindly increasing physics integration steps.
+
+Clearly distinguish historical reconstruction from prediction.
+
+## 14. Interactive physics laboratory
+
+Create a separate sandbox that does not modify the canonical universe.
+
+Allow users to:
+
+- Create stars and planets.
+- Modify planetary mass.
+- Change orbital velocity.
+- Adjust gravitational parameters.
+- Simulate binary star systems.
+- Observe planetary collisions.
+- Simulate asteroid impacts.
+- Create stable and unstable orbits.
+- Explore tidal forces.
+- Visualize gravitational slingshots.
+- Experiment with stellar evolution.
+- Observe simplified galaxy mergers.
+- Compare hypothetical solar systems.
+
+Use appropriate numerical integration methods and display simulation limitations.
+
+Provide reset, undo, save scenario, and share scenario controls.
+
+## 15. Scientific visualization modes
+
+Add selectable observation modes:
+
+- Visible light.
+- Infrared.
+- Ultraviolet.
+- Radio.
+- X-ray.
+- Gamma-ray.
+- Cosmic microwave background.
+- Dark matter model.
+- Gravitational field.
+- Magnetic field.
+- Thermal visualization.
+- Orbital trajectories.
+- Atmospheric composition.
+- Light pollution.
+- Redshift.
+- Lookback time.
+
+Use real survey imagery when available and clearly identify synthetic false-color representations.
+
+## 16. Space exploration mode
+
+Include selected historical and contemporary missions:
+
+- Voyager 1 and 2.
+- Pioneer missions.
+- New Horizons.
+- James Webb Space Telescope.
+- Hubble Space Telescope.
+- Parker Solar Probe.
+- Apollo missions.
+- Mars rovers.
+- International Space Station.
+
+Display mission histories, trajectories, distances, destinations, and scientific achievements using available mission data.
+
+Create a spacecraft-follow camera and a cinematic cockpit-style exploration mode.
+
+## 17. Microscopic universe
+
+Allow exploration beyond human scale.
+
+Include:
+
+- Human cells.
+- Cell organelles.
+- DNA double helix.
+- Proteins.
+- Molecules.
+- Atomic structures.
+- Electron probability clouds.
+- Atomic nuclei.
+- Protons and neutrons.
+- Quark models.
+- Quantum-field concepts.
+- Theoretical Planck-scale visualization.
+
+Do not depict electrons as literally orbiting nuclei like planets.
+
+Clearly identify conceptual representations that cannot be directly visualized.
+
+## 18. Mind-blowing UI and UX
+
+Design a premium cinematic interface with the precision of an advanced scientific spacecraft.
+
+Visual identity:
+
+- Near-black backgrounds.
+- Deep obsidian glass panels.
+- Subtle cyan, electric blue, violet, and amber accents.
+- Thin luminous borders.
+- Minimalist typography.
+- Atmospheric gradients.
+- Fine scientific grid patterns.
+- Restrained holographic effects.
+- Smooth, physically inspired motion.
+- High information density without clutter.
+
+Avoid excessive neon, generic gradient cards, distracting animations, and conventional marketing website layouts.
+
+The universe must occupy the entire screen.
+
+### Top navigation
+
+Include:
+
+- OMNIVERSE identity.
+- Universal search.
+- Current simulation mode.
+- Observation date.
+- Rendering status.
+- Settings.
+- Fullscreen.
+
+### Left exploration panel
+
+Create an expandable cosmic hierarchy tree containing universe structures, galaxies, stars, planets, Earth, cities, and microscopic environments.
+
+Selecting an object initiates a cinematic camera transition.
+
+### Right scientific inspector
+
+Display context-sensitive information:
+
+- Object name.
+- Classification.
+- Coordinates.
+- Distance.
+- Diameter.
+- Mass.
+- Age.
+- Temperature.
+- Gravity.
+- Orbital velocity.
+- Atmospheric composition.
+- Scientific description.
+- Data source.
+- Confidence or simulation status.
+
+### Bottom timeline
+
+Create a cinematic timeline with playback controls, speed adjustment, epoch markers, date selection, and a draggable time cursor.
+
+### Dynamic scale indicator
+
+Continuously display the current scale in appropriate units:
+
+- Kilometers.
+- Astronomical units.
+- Light-years.
+- Parsecs.
+- Megaparsecs.
+- Gigaparsecs.
+- Meters.
+- Micrometers.
+- Nanometers.
+
+### Navigation HUD
+
+Include:
+
+- Orientation compass.
+- Camera velocity.
+- Field of view.
+- Current reference frame.
+- Distance to target.
+- Target-lock indicator.
+- Mini-map.
+- Coordinate grid.
+- Contextual breadcrumbs.
+
+### Command palette
+
+Add a keyboard-accessible command palette.
+
+Example commands:
+
+- Take me to Saturn.
+- Show Sagittarius A*.
+- Find Chennai.
+- Return to Earth.
+- Go to the Big Bang.
+- Show the nearest stars.
+- Observe the formation of the Moon.
+- Show Earth 100 million years ago.
+- Travel to Andromeda.
+
+Implement deterministic search and command parsing without requiring a paid AI API.
+
+## 19. Cinematic experience
+
+Create a breathtaking first-launch sequence.
+
+Begin with darkness, transition into an educational visualization of cosmic expansion, reveal the cosmic web, approach the Milky Way, travel toward the Sun, pass through the solar system, and arrive above Earth.
+
+Include:
+
+- Volumetric lighting.
+- Physically inspired bloom.
+- Atmospheric scattering.
+- HDR tone mapping.
+- Filmic exposure.
+- Adaptive depth of field.
+- Procedural nebulae.
+- Gravitational lensing.
+- Smooth camera interpolation.
+- Subtle motion blur.
+- Optional cinematic letterboxing.
+- Original or appropriately licensed ambient soundscapes.
+
+Sound in space must be presented as artistic sonification, not literal sound propagation through vacuum.
+
+Provide a skip-intro option and reduced-motion settings.
+
+## 20. Guided journeys
+
+Create narrated or text-guided educational expeditions:
+
+- The story of everything.
+- Journey to the edge of the observable universe.
+- Inside the Milky Way.
+- Death of a massive star.
+- Journey toward a black hole.
+- Grand tour of the solar system.
+- From space to your hometown.
+- Formation of Earth.
+- From atoms to galaxies.
+- The possible future of the universe.
+- Humanity's journey into space.
+
+Include pause, skip, replay, and interactive checkpoints.
+
+## 21. Additional features
+
+Implement useful advanced functionality:
+
+- Cosmic distance calculator.
+- Light-travel-time calculator.
+- Planetary weight calculator.
+- Astronomical event calendar.
+- Constellation overlays.
+- Exoplanet explorer.
+- Object comparison mode.
+- Side-by-side planetary size comparisons.
+- Sky view from selected planets.
+- Custom observer coordinates.
+- Telescope simulation.
+- Screenshot mode.
+- Cinematic camera-path editor.
+- Bookmarks and favorites.
+- Exploration history.
+- Shareable object and camera URLs.
+- Offline mode for cached environments.
+- Educational quizzes.
+- Interactive scientific glossary.
+- Accessible keyboard navigation.
+- Touchscreen pinch-to-zoom.
+- Gamepad support.
+- Optional WebXR exploration.
+- Fullscreen planetarium mode.
+
+## 22. Scientific data sources
+
+Prioritize public and appropriately licensed datasets from:
+
+- NASA.
+- ESA.
+- NASA JPL Horizons.
+- Gaia astronomical catalogs.
+- NASA Exoplanet Archive.
+- Sloan Digital Sky Survey.
+- SIMBAD.
+- NASA Planetary Data System.
+- USGS.
+- OpenStreetMap.
+- Natural Earth.
+- Copernicus.
+- NASA Earthdata.
+- Publicly accessible planetary texture repositories.
+
+Respect attribution requirements, API limits, CORS restrictions, licensing conditions, and tile-provider usage policies.
+
+Preprocess large datasets into compact, streamable static assets where legally permitted.
+
+Do not depend on unavailable or restricted services.
+
+Never fabricate live scientific data.
+
+## 23. Performance engineering
+
+The application must be optimized for ordinary laptops, desktops, tablets, and smartphones.
+
+Implement:
+
+- GPU instancing.
+- Frustum culling.
+- Spatial partitioning.
+- Adaptive level of detail.
+- Terrain quadtree subdivision.
+- Progressive texture loading.
+- Compressed textures.
+- Geometry compression.
+- Object pooling.
+- Web Workers.
+- Lazy-loaded modules.
+- Dynamic resolution scaling.
+- Adaptive particle density.
+- Memory management.
+- GPU resource disposal.
+- Mobile-specific rendering profiles.
+- Intelligent asset caching.
+
+Provide four quality presets:
+
+- Low.
+- Balanced.
+- Ultra.
+- Cinematic.
+
+Target 60 FPS on capable hardware and a usable 30 FPS on supported lower-powered devices.
+
+Never freeze the interface while loading astronomical data.
+
+Display meaningful loading progress.
+
+## 24. Scientific integrity
+
+Accuracy is a fundamental requirement.
+
+Every major visualization must identify its classification:
+
+- Observational data.
+- Validated physical model.
+- Scientific reconstruction.
+- Procedural approximation.
+- Artistic visualization.
+- Theoretical or speculative model.
+
+Do not confuse the observable universe with the entire universe.
+
+Do not imply that humanity has mapped every star, planet, street, building, or particle.
+
+Do not present generated terrain or fictional planetary systems as confirmed discoveries.
+
+Use SI units internally where practical.
+
+Maintain consistent coordinate systems, physical constants, reference epochs, and source documentation.
+
+## 25. GitHub Pages deployment
+
+Create a complete, production-ready repository containing:
+
+- Source code.
+- Modular simulation engines.
+- Reusable UI components.
+- Shader libraries.
+- Data-processing scripts.
+- Public assets.
+- Scientific dataset manifests.
+- Automated tests.
+- Documentation.
+- Attribution notices.
+- License information.
+- GitHub Actions deployment workflow.
+
+Configure Vite for GitHub Pages repository subpaths.
+
+Ensure all assets load correctly after deployment.
+
+Use hash-based routing or another static-host-compatible navigation solution.
+
+The application must build successfully using:
+
+npm install
+
+npm run dev
+
+npm run build
+
+npm run preview
+
+Configure automated deployment from the main branch.
+
+Do not expose API credentials in client-side code.
+
+## 26. Implementation strategy
+
+Build the project in functional phases.
+
+Phase 1: Core rendering engine, camera navigation, scientific HUD, solar system, Earth, and GitHub Pages deployment.
+
+Phase 2: Stellar catalogs, galaxies, cosmic web, hierarchical scale navigation, and universal search.
+
+Phase 3: Earth terrain, geographical datasets, city search, and personalized cosmic journeys.
+
+Phase 4: Cosmic timeline, Big Bang visualization, black holes, and stellar evolution.
+
+Phase 5: Physics laboratory, spacecraft missions, observation modes, and educational expeditions.
+
+Phase 6: Microscopic exploration, advanced cinematic tools, WebXR, offline support, and performance refinement.
+
+Each phase must produce a working application.
+
+Do not add nonfunctional buttons or pretend unfinished features are implemented.
+
+## 27. Final acceptance criteria
+
+The finished experience must:
+
+- Launch directly into an interactive 3D universe.
+- Allow meaningful exploration at multiple cosmic scales.
+- Provide smooth transitions between astronomical objects.
+- Include a functional solar system and Earth.
+- Support city search and permission-based location navigation.
+- Provide scientifically grounded time controls.
+- Display accurate contextual information.
+- Clearly label approximations.
+- Work on GitHub Pages.
+- Support desktop and mobile interaction.
+- Maintain responsive performance.
+- Have no broken navigation or decorative-only controls.
+- Include complete setup and deployment documentation.
+
+## 28. Final execution directive
+
+Act as a multidisciplinary team consisting of an astrophysicist, cosmologist, planetary scientist, geospatial engineer, GPU graphics programmer, simulation engineer, senior frontend architect, cinematic director, and world-class UI/UX designer.
+
+Make architectural decisions that prioritize scientific integrity, immersion, maintainability, and performance.
+
+Do not stop at planning, mockups, pseudocode, or static screenshots.
+
+Create actual working source files, implement the simulation systems, test the application, resolve build errors, and prepare it for deployment.
+
+When a feature is technically impossible within browser or static-hosting limitations, implement the closest scientifically responsible alternative and document the limitation.
+
+The result should make users feel that they are not visiting a website.
+
+They are exploring existence itself.
+
+**OMNIVERSE — Reality is the interface.**

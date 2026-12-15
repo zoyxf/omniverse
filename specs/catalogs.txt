@@ -1,0 +1,640 @@
+# OMNIVERSE — Complete Scientific Knowledge Expansion
+
+## 1. Absolute completeness directive
+
+Do not restrict the simulator to popular astronomical objects or simplified educational examples.
+
+Integrate all legally accessible, scientifically documented astronomical catalogs, planetary databases, geographical datasets, historical records, and observational surveys available at the time of implementation.
+
+Every documented object must have a unique identity, searchable designation, scientific metadata, source attribution, and a corresponding visualization where sufficient data exists.
+
+Do not impose arbitrary limits on the number of supported astronomical objects.
+
+Use expandable, versioned scientific catalogs rather than manually maintained lists.
+
+## 2. Complete solar system database
+
+Include every officially recognized planet:
+
+- Mercury
+- Venus
+- Earth
+- Mars
+- Jupiter
+- Saturn
+- Uranus
+- Neptune
+
+Include the five IAU-recognized dwarf planets:
+
+- Ceres
+- Pluto
+- Haumea
+- Makemake
+- Eris
+
+Include additional dwarf planet candidates with their appropriate scientific classification.
+
+For every planet, provide:
+
+- Official name and alternative names.
+- Name origin and mythology.
+- Discovery history.
+- Age.
+- Mass.
+- Volume.
+- Equatorial and polar diameter.
+- Surface area.
+- Density.
+- Surface gravity.
+- Escape velocity.
+- Rotation period.
+- Orbital period.
+- Orbital eccentricity.
+- Orbital inclination.
+- Axial tilt.
+- Perihelion and aphelion.
+- Average orbital velocity.
+- Atmospheric pressure.
+- Atmospheric composition.
+- Minimum, maximum, and average temperature.
+- Internal structure.
+- Magnetic field.
+- Geological composition.
+- Ring systems.
+- Natural satellites.
+- Seasonal cycles.
+- Known weather patterns.
+- Scientific missions.
+- Habitability assessments.
+- Surface imagery.
+- Elevation maps.
+- Historical observations.
+- Scientific references.
+
+Allow users to inspect planetary interiors using interactive animated cross-sections.
+
+## 3. Every documented moon
+
+Import the complete available natural satellite catalogs.
+
+Include every officially named moon and every documented provisional satellite designation.
+
+Do not limit the simulation to Earth's Moon, Europa, Titan, or other famous satellites.
+
+Include all documented satellites of Mars, Jupiter, Saturn, Uranus, Neptune, dwarf planets, asteroids, and trans-Neptunian objects.
+
+For every moon, include:
+
+- Official name.
+- Provisional designation.
+- Parent body.
+- Discovery date.
+- Discoverer.
+- Naming origin.
+- Dimensions.
+- Mass.
+- Density.
+- Surface gravity.
+- Orbital characteristics.
+- Rotation.
+- Tidal locking status.
+- Surface composition.
+- Geological features.
+- Atmospheric properties.
+- Potential subsurface oceans.
+- Available imagery.
+- Exploration history.
+- Scientific uncertainty.
+
+Automatically support newly confirmed moons through catalog updates.
+
+## 4. Every cataloged asteroid and minor planet
+
+Integrate the Minor Planet Center and JPL Small-Body Database datasets.
+
+Include:
+
+- Numbered asteroids.
+- Named asteroids.
+- Unnumbered objects.
+- Provisional designations.
+- Main-belt asteroids.
+- Near-Earth asteroids.
+- Potentially hazardous asteroids.
+- Trojan asteroids.
+- Centaurs.
+- Binary asteroids.
+- Contact binaries.
+- Trans-Neptunian objects.
+- Kuiper belt objects.
+- Scattered-disk objects.
+- Interstellar objects.
+- Other documented minor planets.
+
+Examples include Ceres, Vesta, Pallas, Hygiea, Eros, Bennu, Ryugu, Apophis, Psyche, Itokawa, Arrokoth, and all remaining available catalog entries.
+
+For every object, include available:
+
+- Official name and designation.
+- Discovery date and observatory.
+- Orbital elements.
+- Diameter.
+- Shape.
+- Rotation period.
+- Albedo.
+- Spectral classification.
+- Composition.
+- Estimated mass.
+- Orbital uncertainty.
+- Close-approach history.
+- Predicted close approaches.
+- Associated missions.
+- Radar observations.
+- Available shape models.
+
+Render measured shapes when available.
+
+Use explicitly labeled procedural shapes otherwise.
+
+## 5. Every documented comet
+
+Include all accessible cataloged periodic and nonperiodic comets.
+
+Support:
+
+- Halley-type comets.
+- Jupiter-family comets.
+- Long-period comets.
+- Sungrazing comets.
+- Interstellar comets.
+- Extinct comet candidates.
+- Fragmented comets.
+- Historical comet observations.
+
+Simulate orbital motion, nucleus rotation, sublimation, dust tails, ion tails, solar heating, and fragmentation using appropriate physical approximations.
+
+Display orbital predictions and uncertainties.
+
+## 6. Complete stellar database
+
+Integrate available stellar catalogs, including Gaia, Hipparcos, Tycho, SIMBAD, and other appropriate astronomical surveys.
+
+Support every available cataloged star rather than only naked-eye stars.
+
+Include:
+
+- Official proper names.
+- Bayer designations.
+- Flamsteed designations.
+- Henry Draper identifiers.
+- Hipparcos identifiers.
+- Gaia source identifiers.
+- Variable star designations.
+- Other recognized catalog identifiers.
+
+Resolve duplicate records across catalogs into unified astronomical identities.
+
+For each star, display available:
+
+- Right ascension.
+- Declination.
+- Parallax.
+- Distance.
+- Distance uncertainty.
+- Proper motion.
+- Radial velocity.
+- Apparent magnitude.
+- Absolute magnitude.
+- Luminosity.
+- Effective temperature.
+- Spectral classification.
+- Stellar radius.
+- Mass.
+- Estimated age.
+- Metallicity.
+- Chemical abundances.
+- Rotation.
+- Variability.
+- Stellar evolution stage.
+- Binary or multiple-star relationships.
+- Known exoplanets.
+- Circumstellar disks.
+- Discovery and observation history.
+
+Where reliable measurements exist, animate stellar motion through three-dimensional space.
+
+Do not assign invented proper names to real unnamed stars.
+
+## 7. Every confirmed exoplanet
+
+Integrate the NASA Exoplanet Archive and other validated exoplanet catalogs.
+
+Include:
+
+- Confirmed exoplanets.
+- Candidate exoplanets.
+- Retracted or disputed detections, appropriately labeled.
+- Hot Jupiters.
+- Super-Earths.
+- Mini-Neptunes.
+- Gas giants.
+- Rocky planets.
+- Circumbinary planets.
+- Rogue planet candidates.
+- Potential ocean worlds.
+- Potentially habitable planets.
+
+Display:
+
+- Planet designation.
+- Host star.
+- Discovery method.
+- Discovery year.
+- Discovering mission.
+- Orbital period.
+- Orbital radius.
+- Mass.
+- Radius.
+- Density.
+- Equilibrium temperature.
+- Orbital eccentricity.
+- Transit depth.
+- Atmospheric observations.
+- Habitability indicators.
+- Measurement uncertainties.
+- Scientific publications.
+
+Generate physically plausible visualizations based on measured properties.
+
+Never present generated exoplanet surfaces as actual photographs.
+
+## 8. Complete deep-sky object database
+
+Integrate available entries from:
+
+- Messier Catalog.
+- New General Catalogue.
+- Index Catalogue.
+- Caldwell Catalogue.
+- Principal Galaxies Catalogue.
+- Uppsala General Catalogue.
+- Abell Catalog.
+- Sharpless Catalog.
+- Barnard Catalog.
+- Lynds nebula catalogs.
+- Other scientifically relevant surveys.
+
+Include galaxies, nebulae, star clusters, planetary nebulae, supernova remnants, molecular clouds, dark nebulae, and active galactic nuclei.
+
+Display every available object designation, coordinate, distance estimate, morphology, apparent size, brightness, spectral information, and associated observation.
+
+## 9. All 88 official constellations
+
+Include all International Astronomical Union constellations with:
+
+- Official names.
+- Abbreviations.
+- Astronomical boundaries.
+- Major stars.
+- Common constellation line patterns.
+- Mythological history.
+- Cultural interpretations.
+- Visibility by observer location.
+- Seasonal visibility.
+- Associated deep-sky objects.
+- Meteor showers.
+
+Allow constellation overlays from any selected observation point.
+
+Distinguish official constellation boundaries from traditional and culturally specific line drawings.
+
+## 10. Compact astronomical objects
+
+Integrate documented catalogs of:
+
+- Stellar-mass black holes.
+- Intermediate-mass black hole candidates.
+- Supermassive black holes.
+- Neutron stars.
+- Pulsars.
+- Magnetars.
+- White dwarfs.
+- Brown dwarfs.
+- Quasars.
+- Blazars.
+- Radio galaxies.
+- X-ray binaries.
+- Gravitational-wave event sources.
+- Fast radio bursts.
+- Gamma-ray bursts.
+
+Include measured physical properties, observational history, host environments, detection methods, and scientific uncertainty.
+
+## 11. Complete planetary surface nomenclature
+
+Integrate the IAU Gazetteer of Planetary Nomenclature.
+
+Include every available officially named planetary surface feature:
+
+- Craters.
+- Mountains.
+- Valleys.
+- Canyons.
+- Plains.
+- Volcanoes.
+- Ridges.
+- Basins.
+- Scarps.
+- Dunes.
+- Chaos terrain.
+- Landing sites.
+- Other recognized geological formations.
+
+Every named feature must be searchable and selectable on the relevant planetary surface.
+
+Examples include Olympus Mons, Valles Marineris, Tycho Crater, Mare Tranquillitatis, and all other supported official features.
+
+Display geographic coordinates, dimensions, elevation where available, naming history, and geological context.
+
+## 12. Every documented space mission
+
+Integrate accessible mission archives and spacecraft catalogs.
+
+Include:
+
+- Artificial satellites.
+- Space stations.
+- Space probes.
+- Landers.
+- Rovers.
+- Space telescopes.
+- Crewed missions.
+- Lunar missions.
+- Planetary missions.
+- Interplanetary missions.
+- Deep-space missions.
+- Historical spacecraft.
+- Active spacecraft.
+- Decommissioned spacecraft.
+- Publicly cataloged orbital debris.
+
+Provide launch date, mission operator, spacecraft specifications, destination, mission status, trajectory, discoveries, instruments, and historical imagery where available.
+
+Do not fabricate current spacecraft positions.
+
+## 13. Complete Earth knowledge system
+
+Integrate global geographical datasets covering:
+
+- Countries and territories.
+- States and provinces.
+- Districts.
+- Cities.
+- Towns.
+- Villages.
+- Neighborhoods.
+- Streets.
+- Roads.
+- Buildings.
+- Mountains.
+- Rivers.
+- Lakes.
+- Oceans.
+- Seas.
+- Islands.
+- Deserts.
+- Forests.
+- Glaciers.
+- Volcanoes.
+- National parks.
+- Historical monuments.
+- Public landmarks.
+- Transportation networks.
+- Airports.
+- Railway stations.
+- Ports.
+- Public infrastructure.
+
+Use real map coordinates, available elevation data, building footprints, satellite imagery, and geographical identifiers.
+
+Support exploration down to street and building level wherever suitable data exists.
+
+Do not invent unmapped buildings or claim complete worldwide coverage.
+
+## 14. Complete microscopic knowledge system
+
+Include all 118 currently recognized chemical elements and support future official additions.
+
+For each element, provide:
+
+- Name.
+- Symbol.
+- Atomic number.
+- Atomic mass.
+- Electron configuration.
+- Isotopes.
+- Physical properties.
+- Chemical properties.
+- Discovery history.
+- Cosmic abundance.
+- Formation mechanisms.
+- Common compounds.
+- Crystal structures where available.
+
+Integrate accessible molecular, protein, and biological databases.
+
+Include educational representations of:
+
+- Fundamental particles.
+- Standard Model particle families.
+- Atomic nuclei.
+- Electron probability distributions.
+- Chemical bonds.
+- Molecules.
+- Proteins.
+- DNA.
+- RNA.
+- Viruses.
+- Bacteria.
+- Cell structures.
+- Biological tissues.
+- Human anatomy.
+
+Use PubChem, Protein Data Bank, UniProt, and appropriate public scientific repositories.
+
+## 15. Universal object passport
+
+Every supported object must have a structured digital passport containing:
+
+- Unique internal identifier.
+- Official scientific name.
+- Alternative names.
+- Catalog identifiers.
+- Object classification.
+- Parent object.
+- Child objects.
+- Coordinates and reference frame.
+- Reference epoch.
+- Physical properties.
+- Historical information.
+- Discovery information.
+- Available imagery.
+- Available 3D models.
+- Associated scientific publications.
+- Data sources.
+- Measurement uncertainties.
+- Last successful data update.
+- Data completeness score.
+- Visualization classification.
+
+Use standardized units and machine-readable metadata.
+
+Missing measurements must display Unknown or Not Yet Measured rather than invented values.
+
+## 16. Universal search engine
+
+Create a high-performance scientific search system capable of searching across all integrated datasets.
+
+Support:
+
+- Official names.
+- Alternative names.
+- Catalog identifiers.
+- Partial names.
+- Misspellings.
+- Coordinates.
+- Object categories.
+- Physical properties.
+- Discovery dates.
+- Parent systems.
+
+Example queries:
+
+- All moons of Saturn.
+- Every known star within 20 light-years.
+- Asteroids discovered in 2020.
+- Exoplanets larger than Earth.
+- Stars hotter than the Sun.
+- All named craters on Mars.
+- Galaxies within the Virgo Cluster.
+- All known pulsars.
+- Buildings in Chennai where map data exists.
+
+Provide advanced filters, sorting, scientific comparisons, and downloadable metadata where licensing permits.
+
+## 17. Scientific catalog management
+
+Create an automated data pipeline that:
+
+1. Downloads permitted scientific datasets.
+2. Validates file integrity.
+3. Parses source formats.
+4. Normalizes units.
+5. Converts coordinate systems.
+6. Preserves original catalog identifiers.
+7. Detects duplicate astronomical objects.
+8. Resolves cross-catalog identities.
+9. Records measurement uncertainties.
+10. Creates hierarchical spatial indexes.
+11. Compresses data into streamable chunks.
+12. Generates searchable metadata.
+13. Publishes versioned dataset manifests.
+14. Validates updated records.
+15. Reports newly added or changed discoveries.
+
+Use appropriate astronomical data formats such as FITS, VOTable, CSV, Parquet, Arrow, and compact binary formats during preprocessing.
+
+Use browser-compatible representations for runtime loading.
+
+## 18. Automatically updated scientific knowledge
+
+Configure scheduled GitHub Actions workflows to check supported public scientific sources for updates.
+
+Use appropriate update frequencies based on source policies and dataset release schedules.
+
+Display a scientific data dashboard showing:
+
+- Catalog name.
+- Catalog version.
+- Number of available records.
+- Number of imported records.
+- Last successful update.
+- Latest available release.
+- Newly discovered objects.
+- Changed classifications.
+- Missing or unavailable records.
+- Source availability.
+- Data ingestion errors.
+
+Never display a dataset as current when its update failed.
+
+Do not claim real-time completeness.
+
+## 19. Reality coverage mode
+
+Create an interactive coverage map that distinguishes:
+
+- Directly observed objects.
+- Objects with measured three-dimensional positions.
+- Objects with uncertain distances.
+- Objects with only sky-coordinate measurements.
+- Confirmed objects without detailed physical measurements.
+- Reconstructed environments.
+- Procedurally generated environments.
+- Unobserved regions.
+- Theoretical structures.
+
+Allow users to toggle between Scientific Data Only and Immersive Visualization modes.
+
+Scientific Data Only must exclude fictional objects and unsupported visual claims.
+
+## 20. Extreme-scale architecture
+
+Design for catalogs containing millions or billions of records.
+
+Never load the entire astronomical database into browser memory.
+
+Use:
+
+- HEALPix spatial indexing.
+- Hierarchical octrees.
+- Spatial catalog tiling.
+- Progressive point-cloud streaming.
+- GPU-instanced rendering.
+- Compact binary data.
+- Compressed textures.
+- On-demand metadata loading.
+- Local cache eviction.
+- Background data decoding.
+- View-dependent object selection.
+- Adaptive rendering budgets.
+- Multi-resolution survey imagery.
+
+GitHub Pages must host the application shell, essential datasets, indexes, and permitted compact assets.
+
+For enormous scientific catalogs, query or stream from suitable public archives where supported.
+
+If a source cannot be accessed directly from a static website, provide a documented preprocessing and import workflow.
+
+Respect hosting limits, bandwidth limits, API policies, and licensing requirements.
+
+## 21. Absolute final requirement
+
+OMNIVERSE must not be a demonstration containing a few manually selected objects.
+
+It must be an extensible scientific exploration platform capable of representing every accessible cataloged object at the appropriate scale.
+
+Every object must be searchable when included in an integrated catalog.
+
+Every object must be inspectable when metadata exists.
+
+Every object must be visualizable when sufficient positional or structural information exists.
+
+Every measurement must have a traceable source.
+
+Every approximation must be identified.
+
+Every scientific discovery must be capable of being added without redesigning the application.
+
+Build the closest scientifically responsible digital representation of known reality that current web technology can support.
